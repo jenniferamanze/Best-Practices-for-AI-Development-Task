@@ -51,7 +51,15 @@ I asked AI to:
 “Simulate a code review — critique for style and correctness.”
 
 Git Diff (before vs after AI refactor)
+diff --git a/index.ts b/index.ts
+index aa54fa4..81b73b1 100644
+--- a/index.ts
++++ b/index.ts
+@@ -9,3 +9,5 @@ formatDate(new Date(), 'YYYY-MM-DD', { timeZone: 'America/New_York' });
 
+ // Error handling
+ formatDate('invalid', 'YYYY-MM-DD', { fallback: 'Invalid Date' });
+:
 
 6. Reflection
 
